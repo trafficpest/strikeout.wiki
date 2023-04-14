@@ -1,4 +1,4 @@
-# StrikeOut Setup
+# Setup
 
 ## First Access
 
