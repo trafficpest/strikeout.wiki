@@ -1,5 +1,3 @@
-# Setup
-
 ## First Access
 
 When you first access your StrikeOut address you will be greeted with a login screen `StrikeOut Access`
