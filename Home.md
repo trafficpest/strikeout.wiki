@@ -7,4 +7,6 @@ StrikeOut is a web based application to integrate Bitcoin Lightning payment chec
 
 [Invoices](https://github.com/trafficpest/strikeout/wiki/Invoices)
 
+[Webhooks](https://github.com/trafficpest/strikeout/wiki/Webhooks)
+
 [Sceenshots](https://github.com/trafficpest/strikeout/wiki/Sceenshots)
