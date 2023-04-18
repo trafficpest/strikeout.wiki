@@ -5,9 +5,15 @@ The password will be empty. Leave it blank and submit the form. You should be lo
 
 ![Login Screenshot](https://tributecps.com/strikeout/doc/img/access-400.png)
 
-You should land on the `Configure` Page. You can also access it any time in the `menu` here
+You should land on the `index` page. 
+
+![Index Screenshot](https://tributecps.com/strikeout/doc/img/index-400.png)
+
+You can also access the `index` page at any time clicking the StrikeOut logo in the `Nav Menu` on the top left of every page. The full `nav menu` is pictured here.
 
 ![StrikeOut Menu](https://tributecps.com/strikeout/doc/img/menu-400.png)
+
+Click on the `Configure` icon on the `Index` menu or in the `Nav Menu`
 
 ## Configuration
 
