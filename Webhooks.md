@@ -71,5 +71,20 @@ This is the account you will put the credit(-) in to balance the accounts. For e
 
 4. Customer Payment (Tax ID) will match the payment to the client with the corresponding field in FA.
 
+Note: Any `Customer Payment` where the ref is not located will become a `Bank Deposit` in the appropriate account and will be noted in the `fa.log`. You can modify the deposit in Front Accounting to customer and apply it to the appropriate account as needed. 
 
+## Creating Plugins
 
+To create your own plugin, place your `webhook.php` file in the `/webhooks/` directory and create a folder with whatever assets needed for the plugin to work. To be added to the main `index` icon page and  the `nav` menu your plugin folder will need `/folder-name/inc/ui/index-menu.php` and `/folder-name/inc/ui/nav-menu.php` with the content you will to add to the corresponding areas. When a merchant clicks on these links it will navigate them to the root of your folder ie your `index.php`
+
+Basic Plugin Dir Structure
+```
+Webhooks/
+->Your-Dir/
+  ->inc/
+    ->ui/
+      ->index-menu.php
+      ->nav-menu.php
+  ->index.php
+->Your-webhook.php
+```
