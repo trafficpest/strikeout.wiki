@@ -8,6 +8,7 @@
 ### Merchant Side
 ***
 ![login](https://tributecps.com/strikeout/doc/img/access-400.png)
+![Index Menu](https://tributecps.com/strikeout/doc/img/index-400.png)
 ![Create Invoice](https://tributecps.com/strikeout/doc/img/create-inv.png)
 ![Configure StrikeOut](https://tributecps.com/strikeout/doc/img/configure-400.png)
 ![Menu](https://tributecps.com/strikeout/doc/img/menu-400.png)
