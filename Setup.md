@@ -7,7 +7,6 @@ The password will be empty. Leave it blank and submit the form. You should be lo
 
 You should land on the `index` page. 
 
-![Index Screenshot](https://tributecps.com/strikeout/doc/img/index-400.png)
 
 You can also access the `index` page at any time clicking the StrikeOut logo in the `Nav Menu` on the top left of every page. The full `nav menu` is pictured here.
 
