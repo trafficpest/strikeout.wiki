@@ -44,10 +44,12 @@ You will be given the api key needed to copy and paste into StrikeOut
 
 ### QR Image Dir
 This is the directory where generated QR images will be stored on your server. You might want to change this to a temp directory on your server such as a `tmp` on Unix like operating systems. 
+
 Note: It must be accessible to your http server for clients. Path is from the root of your install
 
 ### Redirect After Payment
 This is web address or directory where clients will be taken after a successful payment. Maybe a thank you page or customer dashboard
+
 Note: You can put a full URL or a path from the root of your install location.
 
 ### Timezone
