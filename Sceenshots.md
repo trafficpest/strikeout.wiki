@@ -1,4 +1,3 @@
-# Screenshots
 ### Client Side
 ***
 ![Client Invoice](https://tributecps.com/strikeout/doc/img/client-inv-400.png)
