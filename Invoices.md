@@ -25,7 +25,7 @@ POST & GET value: `amount`
 
 You can send these values to the installation's root `checkout.php` page, which will display active payment options for the client. Alternatively, you can send them directly to a specific payment method's page, for example, `your-hostname/strikeout/methods/paypal`. You can refer to the following HTML form examples to understand how to generate a transaction from your website.
 
-## Calling Strikeout (HTML)
+## Calling Strikeout
 
 ### HTML form Example 1
 This is the `create invoice` form with class info stripped
