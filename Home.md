@@ -10,11 +10,11 @@ Learn how to set up and configure StrikeOut for your website, including integrat
 
 [Payment Methods](https://github.com/trafficpest/strikeout/wiki/Payment-Methods)
 
-Understand how to generate and manage invoices using StrikeOut's accounting features. StrikeOut includes a modified version of the open-source accounting software, FrontAccounting, allowing you to generate QR codes on paper and send auto-emailed invoices to clients.
+Understand how to setup specific payment methods, generate invoices, and activate webhooks.
 
 [Webhooks](https://github.com/trafficpest/strikeout/wiki/Webhooks)
 
-Explore how to utilize webhooks to automate actions and receive notifications, such as recording payments to a CSV file or automating payment entries in FrontAccounting.
+Explore how to utilize webhooks to automate actions and receive notifications, such as recording payments to a CSV file or automating payment entries in FrontAccounting. StrikeOut includes a modified version of the open-source accounting software, FrontAccounting, allowing you to generate QR codes on paper and send auto-emailed invoices to clients.
 
 [Sceenshots](https://github.com/trafficpest/strikeout/wiki/Sceenshots)
 
