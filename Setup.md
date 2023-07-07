@@ -3,16 +3,16 @@
 When you first access your StrikeOut address, you will be greeted with a login screen.
 The password should be left blank. Submit the form and leave the password field empty.
 
-![Login Screenshot](https://tributecps.com/strikeout/doc/img/access-400.png)
+![Login Screenshot](https://tributecps.com/strikeout/doc/img/access1-400.png)
 
 You will land on the `index` page.
 
-![Index Screenshot](https://tributecps.com/strikeout/doc/img/index-400.png)
+![Index Screenshot](https://tributecps.com/strikeout/doc/img/index1-400.png)
 
 Access the `index` page anytime by clicking the StrikeOut logo in the `Nav Menu`
 at the top left.
 
-![StrikeOut Menu](https://tributecps.com/strikeout/doc/img/menu-400.png)
+![StrikeOut Menu](https://tributecps.com/strikeout/doc/img/menu1-400.png)
 
 To access the main configuration page, click on the `StrikeOut` icon in the `Index` menu or in the `Nav Menu`.
 
@@ -20,7 +20,7 @@ To access the main configuration page, click on the `StrikeOut` icon in the `Ind
 
 The Configuration section of the StrikeOut page allows you to provide the necessary information for setting up a payment method. This section is located at the bottom of the page. Please fill in the required fields listed below:
 
-![Configure Screenshot](https://tributecps.com/strikeout/doc/img/configure-400.png)
+![Configure Screenshot](https://tributecps.com/strikeout/doc/img/configure1-400.png)
 
 ## Payee Name
 
