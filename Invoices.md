@@ -25,7 +25,11 @@ POST & GET value: `amount`
 
 You can send these values to the installation's root `checkout.php` page, which will display active payment options for the client. Alternatively, you can send them directly to a specific payment method's page, for example, `your-hostname/strikeout/methods/paypal`. You can refer to the following HTML form examples to understand how to generate a transaction from your website.
 
-## Calling Strikeout
+## Using Strikeout
+There are two ways to utilize StrikeOut: through a webform or by using the Static Invoice form. Both methods offer convenience and flexibility for creating invoices.
+
+## Webforms
+By using the webform, you can generate dynamic invoices directly on your website. This allows for real-time calculation of amounts and provides a seamless payment experience for your customers. Simply embed the webform on your website, and customers can fill in the required details to generate an invoice.
 
 ### HTML form Example 1
 This is the `create invoice` form with class info stripped
@@ -61,6 +65,11 @@ This example demonstrates a pay button with the amount hidden, using a Pay With 
   <input type="submit" value="Pay With Bitcoin">
 </form>
 ```
+
+## Static Invoice
+Alternatively, you can use the `Static Invoice` form to create a static preset invoice. This generates a URL link and a corresponding QR code that you can copy and paste anywhere you need. This method is ideal for scenarios where you want to provide a pre-determined invoice, such as paper invoices, in-store displays, or emails.
+
+By leveraging these options, StrikeOut enables you to create invoices efficiently and cater to different use cases based on your specific requirements. Choose the method that best suits your needs and seamlessly generate invoices for your customers.
 
 ## Invoice Page (Client Side)
 
