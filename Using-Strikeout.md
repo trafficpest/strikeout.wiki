@@ -3,6 +3,30 @@ There are two ways to utilize StrikeOut: through a webform or by using the Stati
 ## Webforms
 By using the webform, you can generate dynamic invoices directly on your website. This allows for real-time calculation of amounts and provides a seamless payment experience for your customers. Simply embed the webform on your website, and customers can fill in the required details to generate an invoice.
 
+## Form Fields
+
+### Name
+This field represents the payee name that will be displayed in the invoice description. If left blank, it will default to `Customer`.
+
+POST & GET value: `name`
+
+### Reference
+Use this field to reference a transaction. Webhook plugins, such as the frontaccounting one, utilize this field to apply payments to a specific customer.
+
+POST & GET value: `custId`
+
+### Action URL
+This field allows you to specify the URL where the customer should be redirected after completing the payment. If no value is set, the customer will be redirected to the default URL you configured on the StrikeOut page.
+
+POST & GET value: `action_url`
+
+### Amount
+This is the only required field to generate an invoice. Enter the amount in USD. If a non-numeric value is entered, StrikeOut will not generate an invoice.
+
+POST & GET value: `amount`
+
+You can send these values to the installation's root `checkout.php` page, which will display active payment options for the client. Alternatively, you can send them directly to a specific payment method's page, for example, `your-hostname/strikeout/methods/paypal`. You can refer to the following HTML form examples to understand how to generate a transaction from your website.
+
 ### HTML form Example 1
 This is the `create invoice` form with class info stripped
 ```
