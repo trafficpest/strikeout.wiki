@@ -12,7 +12,7 @@ Learn how to set up and configure StrikeOut for your website, including integrat
 
 Understand how to setup specific payment methods, generate invoices, and activate webhooks. Also, review how Bitcoin Payments work from the customer's side.
 
-[Webhooks](https://github.com/trafficpest/strikeout/wiki/Webhooks)
+[Webhook Plugins](https://github.com/trafficpest/strikeout/wiki/Webhook-Plugins)
 
 Explore how to utilize webhooks to automate actions and receive notifications, such as recording payments to a CSV file or automating payment entries in FrontAccounting. StrikeOut includes a modified version of the open-source accounting software, FrontAccounting, allowing you to generate QR codes on paper and send auto-emailed invoices to clients.
 
