@@ -2,7 +2,7 @@
 The merchant side of StrikeOut consists of three main sections for each payment method: Invoices, Plugins, and Configuration.
 
 ## Invoices 
-The Invoices section can be found on every payment method page. It allows you to generate and test invoices for StrikeOut. More details about invoice forms can be found on the `Use` page of the wiki.
+The Invoices section can be found on every payment method page. It allows you to generate and test invoices for StrikeOut. More details about invoice forms can be found on the `Using StrikeOut` page of the wiki.
 
 ![Invoice Section](https://tributecps.com/strikeout/doc/img/invoices-400.png)
 
