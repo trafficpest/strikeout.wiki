@@ -18,7 +18,7 @@ The Plugins section provides additional functionality for each payment method. I
 
 ## Configuration
 
-The Configuration section allows you to configure the specific payment method. In this section, you will typically find fields for API keys and sometimes a secret password that needs to be generated.
+The Configuration section enables you to configure the specific payment method. This section usually includes fields for API keys and, in some cases, a secret password that needs to be generated. It is important to note that when creating API keys with payers, it is advisable to avoid enabling payouts if possible.
 
 ![Configure Section](https://tributecps.com/strikeout/doc/img/method-config-400.png)
 
