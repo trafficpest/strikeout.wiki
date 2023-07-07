@@ -39,6 +39,8 @@ This example demonstrates a pay button with the amount hidden, using a Pay With 
 ```
 
 ## Static Invoice
+![Client Invoice](https://tributecps.com/strikeout/doc/img/static-invoice-400.png)
+
 Alternatively, you can use the `Static Invoice` form to create a static preset invoice. This generates a URL link and a corresponding QR code that you can copy and paste anywhere you need. This method is ideal for scenarios where you want to provide a pre-determined invoice, such as paper invoices, in-store displays, or emails.
 
 By leveraging these options, StrikeOut enables you to create invoices efficiently and cater to different use cases based on your specific requirements. Choose the method that best suits your needs and seamlessly generate invoices for your customers.
