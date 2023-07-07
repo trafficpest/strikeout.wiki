@@ -1,8 +1,9 @@
 ## Client Side
 ***
-![Client Invoice](https://tributecps.com/strikeout/doc/img/client-inv-400.png)
-![Invoice Paid](https://tributecps.com/strikeout/doc/img/client-paid-inv-400.png)
-![Invoice Expired](https://tributecps.com/strikeout/doc/img/client-exp-inv-400.png)
+When Bitcoin
+![Client Invoice](https://tributecps.com/strikeout/doc/img/client-inv1-400.png)
+![Invoice Paid](https://tributecps.com/strikeout/doc/img/client-paid-inv1-400.png)
+![Invoice Expired](https://tributecps.com/strikeout/doc/img/client-exp-inv1-400.png)
 
 ## Merchant Side
 ***
