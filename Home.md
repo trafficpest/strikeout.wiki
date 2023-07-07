@@ -1,7 +1,7 @@
 ![logo](https://tributecps.com/strikeout/doc/img/logo-400x100.png)
 # StrikeOut Docs 
 
-Note this Documentation is outdated but the majority is similar, I am updating it constantly.
+Note I am updating this Documentation constantly.
 
 ### Introduction
 Welcome to the StrikeOut documentation! Here, you will find detailed information on how to integrate various payment methods, including Bitcoin Lightning payments, and automate accounting tasks for your website. StrikeOut provides both a client-side payment page and a configuration side for easy setup and configuration.
