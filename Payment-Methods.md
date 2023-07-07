@@ -1,9 +1,30 @@
-## Invoices Section (Merchant Side)
-The `Invoices` section can be found on every payment method. It allows you to test StrikeOut (all active methods) or a specific payment method's settings and generate invoices. The forms in this section consists of the following fields:
+# Merchant Side
+The merchant side of StrikeOut consists of three main sections for each payment method: Invoices, Plugins, and Configuration.
 
-![Invoice Page](https://tributecps.com/strikeout/doc/img/invoices-400.png)
+## Invoices 
+The Invoices section can be found on every payment method page. It allows you to generate and test invoices for StrikeOut. More details about invoice forms can be found on the `Use` page of the wiki.
 
-## Bitcoin (Customer Side)
+![Invoice Section](https://tributecps.com/strikeout/doc/img/invoices-400.png)
+
+## Plugins
+
+The Plugins section provides additional functionality for each payment method. It includes the following options:
+
+* Create Subscription: This form notifies the payment method to send you payment information when a transaction is completed.
+* Activate Webhooks: You can use this option to enable or disable specific actions triggered by webhooks sent by the payment method.
+* Active Subscriptions: This section displays the active subscriptions associated with the payment method.
+
+![Plugins Section](https://tributecps.com/strikeout/doc/img/method-plugin-400.png)
+
+## Configuration
+
+The Configuration section allows you to configure the specific payment method. In this section, you will typically find fields for API keys and sometimes a secret password that needs to be generated.
+
+![Configure Section](https://tributecps.com/strikeout/doc/img/method-config-400.png)
+
+# Customer Side
+
+## Bitcoin
 
 StrikeOut uses a built-in client checkout system for Bitcoin lightning payments. Here's how it works:
 
@@ -27,3 +48,7 @@ If an invoice expires, the customer is presented with an option to renew the inv
 Once the customer successfully completes the payment, a green checkmark confirms the payment. They can then click the continue button to proceed to the page specified in the configure settings on the StrikeOut page or the page provided at the time of invoice creation. It's important to note that the customer's payment wallet will typically display a PAID status as well.
 
 ![Paid Invoice](https://tributecps.com/strikeout/doc/img/client-paid-inv1-400.png)
+
+## Other Methods
+
+Clients will be presented with the payment method's build in checkout system. For example, PayPal's checkout.
