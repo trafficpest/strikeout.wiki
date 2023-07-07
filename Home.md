@@ -10,7 +10,7 @@ Learn how to set up and configure StrikeOut for your website, including integrat
 
 [Payment Methods](https://github.com/trafficpest/strikeout/wiki/Payment-Methods)
 
-Understand how to setup specific payment methods, generate invoices, and activate webhooks.
+Understand how to setup specific payment methods, generate invoices, and activate webhooks. Also, review how Bitcoin Payments work from the customer's side.
 
 [Webhooks](https://github.com/trafficpest/strikeout/wiki/Webhooks)
 
