@@ -25,7 +25,9 @@ POST & GET value: `amount`
 
 You can send these values to the installation's root `checkout.php` page, which will display active payment options for the client. Alternatively, you can send them directly to a specific payment method's page, for example, `your-hostname/strikeout/methods/paypal`. You can refer to the following HTML form examples to understand how to generate a transaction from your website.
 
-## HTML form Example 1
+## Calling Strikeout (HTML)
+
+### HTML form Example 1
 This is the `create invoice` form with class info stripped
 ```
 <form action="your-hostname.com/strikeout/checkout.php" method="post">
@@ -40,7 +42,7 @@ This is the `create invoice` form with class info stripped
 </form>
 ```
 
-## HTML form Example 2
+### HTML form Example 2
 Donate form with only amount set as a `number` input type
 ```
 <form action="your-hostname.com/strikeout/checkout.php" method="post">
@@ -51,7 +53,7 @@ Donate form with only amount set as a `number` input type
 </form>
 ```
 
-## HTML form Example 3
+### HTML form Example 3
 This example demonstrates a pay button with the amount hidden, using a Pay With Bitcoin button that directly calls LNbits.
 ```
 <form action="your-hostname/strikeout/methods/lnbits" method="post">
