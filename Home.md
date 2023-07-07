@@ -18,7 +18,7 @@ Explore how to utilize webhooks to automate actions and receive notifications, s
 
 [Using SrikeOut](https://github.com/trafficpest/strikeout/wiki/Using-StrikeOut)
 
-detailed information on two methods to utilize StrikeOut for invoice generation: webforms and the Static Invoice form. The webform allows you to create dynamic invoices on your website, with real-time calculation and a seamless payment experience. Alternatively, the Static Invoice form generates a static preset invoice with a URL link and QR code, suitable for scenarios like paper invoices or emails.
+Detailed information on two methods to utilize StrikeOut for invoice generation: webforms and the Static Invoice form. The webform allows you to create dynamic invoices on your website, with real-time calculation and a seamless payment experience. Alternatively, the Static Invoice form generates a static preset invoice with a URL link and QR code, suitable for scenarios like paper invoices or emails.
 
 [Sceenshots](https://github.com/trafficpest/strikeout/wiki/Sceenshots)
 
