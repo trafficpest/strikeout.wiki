@@ -1,38 +1,35 @@
 ## Invoices Section (Merchant Side)
-The `Invoices` section can be found on every payment method. It is to let you test StrikeOut (All methods you have active) or a specific payment method's settings and generate invoices. 
-The forms have the four fields that follow:
+The `Invoices` section can be found on every payment method. It allows you to test StrikeOut (all active methods) or a specific payment method's settings and generate invoices. The forms in this section consists of the following fields:
 
 ![Invoice Page](https://tributecps.com/strikeout/doc/img/invoices-400.png)
 
 ### Name
-This is the Payee name that will show on the description of the Invoice if no name is set it will just say `Customer`
+This field represents the payee name that will be displayed in the invoice description. If left blank, it will default to `Customer`.
 
-POST & GET value is `name`
+POST & GET value: `name`
 
 ### Reference
-This is to reference a transaction. Webhook plugins such a the frontaccounting one use this field to apply payments to a specific customer.
+Use this field to reference a transaction. Webhook plugins, such as the frontaccounting one, utilize this field to apply payments to a specific customer.
 
-POST & GET value is `custId`
+POST & GET value: `custId`
 
 ### Action URL
-This is to redirect the customer after payment completion. If no value is set, the customer will be redirected to the default that you set in the configuration on the `StrikeOut` page.
+This field allows you to specify the URL where the customer should be redirected after completing the payment. If no value is set, the customer will be redirected to the default URL you configured on the StrikeOut page.
 
-POST & GET value is `custId`
+POST & GET value: `action_url`
 
 ### Amount
-This is the only field required to generate an invoice. Enter the amount in USD. If a non numeric value is entered Strike will not generate an invoice for you.
+This is the only required field to generate an invoice. Enter the amount in USD. If a non-numeric value is entered, StrikeOut will not generate an invoice.
 
-POST & GET value is `amount`
+POST & GET value: `amount`
 
-These values can be sent to the installation's root `checkout.php` page that will show active payment options for the client or can be sent directly to a payment method's page. Ex: `your-hostname/strikeout/methods/paypal`
-You can look at this HTML source to see an example of how to generate a transaction on from your website.
-
+You can send these values to the installation's root `checkout.php` page, which will display active payment options for the client. Alternatively, you can send them directly to a specific payment method's page, for example, `your-hostname/strikeout/methods/paypal`. You can refer to the following HTML form examples to understand how to generate a transaction from your website.
 
 ## HTML form Example 1
-This is the invoice page with class info stripped
+This is the `create invoice` form with class info stripped
 ```
 <form action="your-hostname.com/strikeout/checkout.php" method="post">
-  <h1>Create Lightning Invoice</h1>
+  <h1>Create Invoice</h1>
   <label for="name">Name:</label>
   <input type="text" id="name" name="name">
   <label for="custId">Reference:</label>
@@ -55,7 +52,7 @@ Donate form with only amount set as a `number` input type
 ```
 
 ## HTML form Example 3
-Pay button with amount set hidden with a Pay With Bitcoin Button calling LNbits directly. 
+This example demonstrates a pay button with the amount hidden, using a Pay With Bitcoin button that directly calls LNbits.
 ```
 <form action="your-hostname/strikeout/methods/lnbits" method="post">
   <input type="hidden"  id="amount" name="amount" value="5.00">
