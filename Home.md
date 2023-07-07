@@ -10,7 +10,7 @@ Welcome to the StrikeOut documentation! Here, you will find detailed information
 
 Learn how to set up and configure StrikeOut for your website, including integration with payment methods such as Strike, LNbits, PayPal, Credit Cards, and more.
 
-[Invoices](https://github.com/trafficpest/strikeout/wiki/Invoices)
+[Methods](https://github.com/trafficpest/strikeout/wiki/Methods)
 
 Understand how to generate and manage invoices using StrikeOut's accounting features. StrikeOut includes a modified version of the open-source accounting software, FrontAccounting, allowing you to generate QR codes on paper and send auto-emailed invoices to clients.
 
