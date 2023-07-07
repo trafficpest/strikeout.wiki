@@ -2,7 +2,7 @@
 # StrikeOut Docs 
 
 ### Introduction
-Welcome to the StrikeOut documentation! Here, you will find detailed information on how to integrate various payment methods, including Bitcoin Lightning payments, and automate accounting tasks for your website. StrikeOut provides both a client-side payment page and a configuration side for easy setup and configuration.
+Welcome to the StrikeOut documentation! Here, you will find detailed information on how to integrate various payment methods, automate accounting tasks, and make the most of StrikeOut's features. Whether you're looking to accept Bitcoin Lightning payments or streamline your accounting processes, we've got you covered.
 
 [Setup](https://github.com/trafficpest/strikeout/wiki/Setup)
 
