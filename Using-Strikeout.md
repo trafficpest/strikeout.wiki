@@ -1,0 +1,1 @@
+There are two ways to utilize StrikeOut: through a webform or by using the Static Invoice form. Both methods offer convenience and flexibility for creating invoices.
