@@ -1,29 +1,37 @@
-## Invoice Page (Merchant Side)
-The `Invoice` page is to let you test your StrikeOut settings and generate invoices. You can look at the HTML source below to see an example of how to generate a transaction. It has the three fields that follow.
+## Invoices Section (Merchant Side)
+The `Invoices` section can be found on every payment method. It is to let you test StrikeOut (All methods you have active) or a specific payment method's settings and generate invoices. 
+The forms have the four fields that follow:
 
 ![Invoice Page](https://tributecps.com/strikeout/doc/img/invoices-400.png)
 
 ### Name
-This is the Payee name that will show on the description of the Lightning Invoice if no name is set it will just say `Customer`
+This is the Payee name that will show on the description of the Invoice if no name is set it will just say `Customer`
 
-POST value is `name`
+POST & GET value is `name`
 
 ### Reference
 This is to reference a transaction. Webhook plugins such a the frontaccounting one use this field to apply payments to a specific customer.
 
-POST value is `custId`
+POST & GET value is `custId`
+
+### Action URL
+This is to redirect the customer after payment completion. If no value is set, the customer will be redirected to the default that you set in the configuration on the `StrikeOut` page.
+
+POST & GET value is `custId`
 
 ### Amount
 This is the only field required to generate an invoice. Enter the amount in USD. If a non numeric value is entered Strike will not generate an invoice for you.
 
-POST value is `amount`
+POST & GET value is `amount`
 
-These values are sent to `checkout.php` page to generate an invoice.
+These values can be sent to the installation's root `checkout.php` page that will show active payment options for the client or can be sent directly to a payment method's page. Ex: `your-hostname/strikeout/methods/paypal`
+You can look at this HTML source to see an example of how to generate a transaction on from your website.
+
 
 ## HTML form Example 1
 This is the invoice page with class info stripped
 ```
-<form action="./checkout.php" method="post">
+<form action="your-hostname.com/strikeout/checkout.php" method="post">
   <h1>Create Lightning Invoice</h1>
   <label for="name">Name:</label>
   <input type="text" id="name" name="name">
@@ -38,7 +46,7 @@ This is the invoice page with class info stripped
 ## HTML form Example 2
 Donate form with only amount set as a `number` input type
 ```
-<form action="./checkout.php" method="post">
+<form action="your-hostname.com/strikeout/checkout.php" method="post">
   <h1>Donate</h1>
   <label for="amount">Amount:</label>
   <input type="number"  id="amount" name="amount" required>
@@ -47,9 +55,9 @@ Donate form with only amount set as a `number` input type
 ```
 
 ## HTML form Example 3
-Pay button with amount set hidden with a Pay With Bitcoin Button. 
+Pay button with amount set hidden with a Pay With Bitcoin Button calling LNbits directly. 
 ```
-<form action="./checkout.php" method="post">
+<form action="your-hostname/strikeout/methods/lnbits" method="post">
   <input type="hidden"  id="amount" name="amount" value="5.00">
   <input type="submit" value="Pay With Bitcoin">
 </form>
